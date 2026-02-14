@@ -73,7 +73,7 @@ export class TeamComponent {
   },
   {
     name: 'أحمد سرور',
-    role: 'UI / UX Designer',
+    role: 'Mobile Application Developer',
     image: 'https://ui-avatars.com/api/?name=Ahmed+Sorour&background=3498DB&color=fff&size=400',
     bio: 'مطور تطبيقات موبايل يعمل على بناء تطبيقات عالية الجودة لأنظمة Android و iOS.',
     skills: ['Flutter', 'Dart', 'REST APIs', 'Firebase', 'State Management'],
